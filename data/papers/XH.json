@@ -1,0 +1,199 @@
+{
+  "schemaVersion": "1.0.0",
+  "code": "XH",
+  "name": "Humanities & Social Sciences",
+  "shortName": "Humanities",
+  "category": "Multi-Section Optional",
+  "verified": false,
+  "pyqStatus": "template",
+  "newIn2027": false,
+  "dataBadge": "Template / Upload Branch PYQ JSON",
+  "markSplit": {
+    "GA": 15,
+    "Compulsory": 25,
+    "Optional": 60,
+    "label": "GA 15 + XH0 Reasoning & Comprehension 25 + ONE of XH1\u2013XH6 = 60 (Total 100)"
+  },
+  "optionalParts": [
+    "XH1 Economics",
+    "XH2 English",
+    "XH3 Linguistics",
+    "XH4 Philosophy",
+    "XH5 Psychology",
+    "XH6 Sociology"
+  ],
+  "honestyNote": "Historical PYQ frequency PDFs for this branch have not yet been uploaded. In line with strict data honesty, NO fake hit counts or probabilities are shown. Track syllabus progress normally, or drop in a custom audited PYQ JSON using the Upload button.",
+  "archiveRange": "Since launch (confirm available years on official archive)",
+  "subjects": [
+    {
+      "id": "XH0 \u2014 Reasoning & Comprehension (Compulsory, 25 Marks)",
+      "name": "XH0 \u2014 Reasoning & Comprehension (Compulsory, 25 Marks)",
+      "syllabus2027Status": "template"
+    },
+    {
+      "id": "XH1 \u2014 Economics (Optional, 60)",
+      "name": "XH1 \u2014 Economics (Optional, 60)",
+      "syllabus2027Status": "template"
+    },
+    {
+      "id": "XH2 \u2014 English (Optional, 60)",
+      "name": "XH2 \u2014 English (Optional, 60)",
+      "syllabus2027Status": "template"
+    },
+    {
+      "id": "XH3 \u2014 Linguistics (Optional, 60)",
+      "name": "XH3 \u2014 Linguistics (Optional, 60)",
+      "syllabus2027Status": "template"
+    },
+    {
+      "id": "XH4 \u2014 Philosophy (Optional, 60)",
+      "name": "XH4 \u2014 Philosophy (Optional, 60)",
+      "syllabus2027Status": "template"
+    },
+    {
+      "id": "XH5 \u2014 Psychology (Optional, 60)",
+      "name": "XH5 \u2014 Psychology (Optional, 60)",
+      "syllabus2027Status": "template"
+    },
+    {
+      "id": "XH6 \u2014 Sociology (Optional, 60)",
+      "name": "XH6 \u2014 Sociology (Optional, 60)",
+      "syllabus2027Status": "template"
+    }
+  ],
+  "topics": [
+    {
+      "id": "xh-01",
+      "rank": 1,
+      "subject": "XH0 \u2014 Reasoning & Comprehension (Compulsory, 25 Marks)",
+      "subtopic": "Reading Comprehension, Expression, Analytical & Logical Reasoning",
+      "hits": null,
+      "denominator": null,
+      "chancePercent": null,
+      "level": "TEMPLATE",
+      "tag": "Source Needed \u2014 Upload Branch PYQ JSON",
+      "mustDo8of8": false,
+      "recentHits": null,
+      "momentum": null,
+      "momentumPp": null,
+      "updated2027": false,
+      "status": "active",
+      "estHours": 5,
+      "overlapKey": null
+    },
+    {
+      "id": "xh-02",
+      "rank": 2,
+      "subject": "XH1 \u2014 Economics (Optional, 60)",
+      "subtopic": "Micro, Macro, Econometrics, International, Public & Indian Economy",
+      "hits": null,
+      "denominator": null,
+      "chancePercent": null,
+      "level": "TEMPLATE",
+      "tag": "Source Needed \u2014 Upload Branch PYQ JSON",
+      "mustDo8of8": false,
+      "recentHits": null,
+      "momentum": null,
+      "momentumPp": null,
+      "updated2027": false,
+      "status": "active",
+      "estHours": 5,
+      "overlapKey": null
+    },
+    {
+      "id": "xh-03",
+      "rank": 3,
+      "subject": "XH2 \u2014 English (Optional, 60)",
+      "subtopic": "Multi-genre Literature, Criticism, Theory & Indian Writing",
+      "hits": null,
+      "denominator": null,
+      "chancePercent": null,
+      "level": "TEMPLATE",
+      "tag": "Source Needed \u2014 Upload Branch PYQ JSON",
+      "mustDo8of8": false,
+      "recentHits": null,
+      "momentum": null,
+      "momentumPp": null,
+      "updated2027": false,
+      "status": "active",
+      "estHours": 5,
+      "overlapKey": null
+    },
+    {
+      "id": "xh-04",
+      "rank": 4,
+      "subject": "XH3 \u2014 Linguistics (Optional, 60)",
+      "subtopic": "Phonetics, Phonology, Morphology, Syntax & Semantics",
+      "hits": null,
+      "denominator": null,
+      "chancePercent": null,
+      "level": "TEMPLATE",
+      "tag": "Source Needed \u2014 Upload Branch PYQ JSON",
+      "mustDo8of8": false,
+      "recentHits": null,
+      "momentum": null,
+      "momentumPp": null,
+      "updated2027": false,
+      "status": "active",
+      "estHours": 5,
+      "overlapKey": null
+    },
+    {
+      "id": "xh-05",
+      "rank": 5,
+      "subject": "XH4 \u2014 Philosophy (Optional, 60)",
+      "subtopic": "Classical Indian & Western Epistemology, Logic & Ethics",
+      "hits": null,
+      "denominator": null,
+      "chancePercent": null,
+      "level": "TEMPLATE",
+      "tag": "Source Needed \u2014 Upload Branch PYQ JSON",
+      "mustDo8of8": false,
+      "recentHits": null,
+      "momentum": null,
+      "momentumPp": null,
+      "updated2027": false,
+      "status": "active",
+      "estHours": 5,
+      "overlapKey": null
+    },
+    {
+      "id": "xh-06",
+      "rank": 6,
+      "subject": "XH5 \u2014 Psychology (Optional, 60)",
+      "subtopic": "Research Methods, Cognition, Development & Clinical Basics",
+      "hits": null,
+      "denominator": null,
+      "chancePercent": null,
+      "level": "TEMPLATE",
+      "tag": "Source Needed \u2014 Upload Branch PYQ JSON",
+      "mustDo8of8": false,
+      "recentHits": null,
+      "momentum": null,
+      "momentumPp": null,
+      "updated2027": false,
+      "status": "active",
+      "estHours": 5,
+      "overlapKey": null
+    },
+    {
+      "id": "xh-07",
+      "rank": 7,
+      "subject": "XH6 \u2014 Sociology (Optional, 60)",
+      "subtopic": "Sociological Theory, Research Methods & Indian Society",
+      "hits": null,
+      "denominator": null,
+      "chancePercent": null,
+      "level": "TEMPLATE",
+      "tag": "Source Needed \u2014 Upload Branch PYQ JSON",
+      "mustDo8of8": false,
+      "recentHits": null,
+      "momentum": null,
+      "momentumPp": null,
+      "updated2027": false,
+      "status": "active",
+      "estHours": 5,
+      "overlapKey": null
+    }
+  ]
+}

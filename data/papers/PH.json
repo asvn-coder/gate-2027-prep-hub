@@ -1,0 +1,167 @@
+{
+  "schemaVersion": "1.0.0",
+  "code": "PH",
+  "name": "Physics",
+  "shortName": "Physics",
+  "category": "Direct Subject",
+  "verified": false,
+  "pyqStatus": "template",
+  "newIn2027": false,
+  "dataBadge": "Template / Upload Branch PYQ JSON",
+  "markSplit": {
+    "GA": 15,
+    "Subject": 85,
+    "label": "GA 15 + Subject 85 = 100"
+  },
+  "optionalParts": [],
+  "honestyNote": "Historical PYQ frequency PDFs for this branch have not yet been uploaded. In line with strict data honesty, NO fake hit counts or probabilities are shown. Track syllabus progress normally, or drop in a custom audited PYQ JSON using the Upload button.",
+  "archiveRange": "Up to 15 years (confirm on gate2027.iitm.ac.in)",
+  "subjects": [
+    {
+      "id": "Mathematical Physics",
+      "name": "Mathematical Physics",
+      "syllabus2027Status": "template"
+    },
+    {
+      "id": "Classical Mechanics",
+      "name": "Classical Mechanics",
+      "syllabus2027Status": "template"
+    },
+    {
+      "id": "Electromagnetic Theory",
+      "name": "Electromagnetic Theory",
+      "syllabus2027Status": "template"
+    },
+    {
+      "id": "Quantum Mechanics",
+      "name": "Quantum Mechanics",
+      "syllabus2027Status": "template"
+    },
+    {
+      "id": "Thermodynamics & Stat Physics",
+      "name": "Thermodynamics & Stat Physics",
+      "syllabus2027Status": "template"
+    },
+    {
+      "id": "Atomic, Solid State, Nuclear & Elec",
+      "name": "Atomic, Solid State, Nuclear & Elec",
+      "syllabus2027Status": "template"
+    }
+  ],
+  "topics": [
+    {
+      "id": "ph-01",
+      "rank": 1,
+      "subject": "Mathematical Physics",
+      "subtopic": "Linear Algebra, Complex, ODEs/PDEs & Group Theory",
+      "hits": null,
+      "denominator": null,
+      "chancePercent": null,
+      "level": "TEMPLATE",
+      "tag": "Source Needed \u2014 Upload Branch PYQ JSON",
+      "mustDo8of8": false,
+      "recentHits": null,
+      "momentum": null,
+      "momentumPp": null,
+      "updated2027": false,
+      "status": "active",
+      "estHours": 5,
+      "overlapKey": null
+    },
+    {
+      "id": "ph-02",
+      "rank": 2,
+      "subject": "Classical Mechanics",
+      "subtopic": "Lagrangian, Hamiltonian & Relativity",
+      "hits": null,
+      "denominator": null,
+      "chancePercent": null,
+      "level": "TEMPLATE",
+      "tag": "Source Needed \u2014 Upload Branch PYQ JSON",
+      "mustDo8of8": false,
+      "recentHits": null,
+      "momentum": null,
+      "momentumPp": null,
+      "updated2027": false,
+      "status": "active",
+      "estHours": 5,
+      "overlapKey": null
+    },
+    {
+      "id": "ph-03",
+      "rank": 3,
+      "subject": "Electromagnetic Theory",
+      "subtopic": "Maxwell's Eqs, Waveguides & Radiation",
+      "hits": null,
+      "denominator": null,
+      "chancePercent": null,
+      "level": "TEMPLATE",
+      "tag": "Source Needed \u2014 Upload Branch PYQ JSON",
+      "mustDo8of8": false,
+      "recentHits": null,
+      "momentum": null,
+      "momentumPp": null,
+      "updated2027": false,
+      "status": "active",
+      "estHours": 5,
+      "overlapKey": null
+    },
+    {
+      "id": "ph-04",
+      "rank": 4,
+      "subject": "Quantum Mechanics",
+      "subtopic": "Schr\u00f6dinger Eq, Angular Momentum & Perturbation",
+      "hits": null,
+      "denominator": null,
+      "chancePercent": null,
+      "level": "TEMPLATE",
+      "tag": "Source Needed \u2014 Upload Branch PYQ JSON",
+      "mustDo8of8": false,
+      "recentHits": null,
+      "momentum": null,
+      "momentumPp": null,
+      "updated2027": false,
+      "status": "active",
+      "estHours": 5,
+      "overlapKey": null
+    },
+    {
+      "id": "ph-05",
+      "rank": 5,
+      "subject": "Thermodynamics & Stat Physics",
+      "subtopic": "Ensembles, Phase Transitions & Quantum Statistics",
+      "hits": null,
+      "denominator": null,
+      "chancePercent": null,
+      "level": "TEMPLATE",
+      "tag": "Source Needed \u2014 Upload Branch PYQ JSON",
+      "mustDo8of8": false,
+      "recentHits": null,
+      "momentum": null,
+      "momentumPp": null,
+      "updated2027": false,
+      "status": "active",
+      "estHours": 5,
+      "overlapKey": null
+    },
+    {
+      "id": "ph-06",
+      "rank": 6,
+      "subject": "Atomic, Solid State, Nuclear & Elec",
+      "subtopic": "Spectroscopy, Band Theory, Semiconductors & Particle Physics",
+      "hits": null,
+      "denominator": null,
+      "chancePercent": null,
+      "level": "TEMPLATE",
+      "tag": "Source Needed \u2014 Upload Branch PYQ JSON",
+      "mustDo8of8": false,
+      "recentHits": null,
+      "momentum": null,
+      "momentumPp": null,
+      "updated2027": false,
+      "status": "active",
+      "estHours": 5,
+      "overlapKey": null
+    }
+  ]
+}

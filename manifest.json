@@ -1,0 +1,43 @@
+{
+  "name": "GATE 2027 Prep Hub",
+  "short_name": "GATE 27 Hub",
+  "description": "Offline-first study planner, verified CS/IT 2010–2026 PYQ blueprint, all 30 GATE 2027 papers, GA + Reasoning YouTube hub, local PDF archive reader, and career overlap matrix.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f6f5f2",
+  "theme_color": "#1e40af",
+  "categories": ["education", "productivity"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    { "name": "Study Plan", "short_name": "Plan", "url": "./index.html#/scheduler" },
+    { "name": "Syllabus Blueprint", "short_name": "Syllabus", "url": "./index.html#/syllabus" },
+    { "name": "GA & YouTube Hub", "short_name": "GA Hub", "url": "./index.html#/ga" }
+  ]
+}

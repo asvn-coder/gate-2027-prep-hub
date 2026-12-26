@@ -1,0 +1,544 @@
+{
+  "schemaVersion": "1.0.0",
+  "examName": "GATE 2027",
+  "fullTitle": "Graduate Aptitude Test in Engineering 2027",
+  "organizingInstitute": "IIT Madras",
+  "officialPortal": "https://gate2027.iitm.ac.in",
+  "resultsTentativeDate": "2027-03-19",
+  "resultsTentativeLabel": "19 March 2027 (Tentative)",
+  "disclaimer": "Tentative — confirm on admit card / gate2027.iitm.ac.in",
+  "examPattern": {
+    "durationMinutes": 180,
+    "durationLabel": "3 Hours (180 mins)",
+    "mode": "Computer Based Test (CBT)",
+    "language": "English",
+    "totalQuestions": 65,
+    "gaQuestions": 10,
+    "subjectQuestions": 55,
+    "totalMarks": 100,
+    "questionTypes": ["MCQ", "MSQ", "NAT"],
+    "markValues": [1, 2],
+    "negativeMarking": {
+      "MCQ": {
+        "1mark": "-1/3 mark for wrong answer",
+        "2mark": "-2/3 mark for wrong answer"
+      },
+      "MSQ": {
+        "penalty": "Zero negative marking",
+        "partialCredit": "NO partial credit — all correct options must be selected"
+      },
+      "NAT": {
+        "penalty": "Zero negative marking",
+        "note": "Numerical Answer Type — entered via virtual keypad"
+      }
+    }
+  },
+  "key2027Updates": [
+    {
+      "id": "revised-syllabi",
+      "severity": "warning",
+      "title": "Revised Syllabi Across Papers",
+      "summary": "Check the official GATE 2027 syllabus PDF on gate2027.iitm.ac.in. CS has 3 rewritten sections (Digital Logic, COA, Computer Networks)."
+    },
+    {
+      "id": "new-ra-paper",
+      "severity": "info",
+      "title": "New Paper: RA — Robotics & Automation",
+      "summary": "Added in GATE 2027 with GA (15) + Part A Compulsory (60) + Part B1 Electrical or B2 Mechanical (25). First-ever cycle (no historical PYQs)."
+    },
+    {
+      "id": "tf-to-xe9",
+      "severity": "info",
+      "title": "TF Merged into XE9",
+      "summary": "Textile Engineering & Fibre Science (formerly standalone TF paper) is converted to optional section XE9 under Engineering Sciences (XE)."
+    },
+    {
+      "id": "cs-flagship-note",
+      "severity": "verified",
+      "title": "CS/IT Flagship Verified Blueprint",
+      "summary": "CS includes audited 2010–2026 PYQ frequency data (17 PDFs, 20 unique sets, 1,300 Qs). Other 29 papers use honest syllabus templates ready for JSON upload."
+    }
+  ],
+  "schedule": [
+    {
+      "date": "2027-02-06",
+      "dayLabel": "6 Feb 2027 (Sat)",
+      "sessions": [
+        { "shift": "FN", "timeLabel": "9:30 AM – 12:30 PM", "startIso": "2027-02-06T09:30:00+05:30", "endIso": "2027-02-06T12:30:00+05:30", "papers": ["CS1", "MT"] },
+        { "shift": "AN", "timeLabel": "2:30 PM – 5:30 PM", "startIso": "2027-02-06T14:30:00+05:30", "endIso": "2027-02-06T17:30:00+05:30", "papers": ["CS2", "ES"] }
+      ]
+    },
+    {
+      "date": "2027-02-07",
+      "dayLabel": "7 Feb 2027 (Sun)",
+      "sessions": [
+        { "shift": "FN", "timeLabel": "9:30 AM – 12:30 PM", "startIso": "2027-02-07T09:30:00+05:30", "endIso": "2027-02-07T12:30:00+05:30", "papers": ["CS3", "GG", "RA"] },
+        { "shift": "AN", "timeLabel": "2:30 PM – 5:30 PM", "startIso": "2027-02-07T14:30:00+05:30", "endIso": "2027-02-07T17:30:00+05:30", "papers": ["AG", "BM", "EE", "GE", "MN", "XH"] }
+      ]
+    },
+    {
+      "date": "2027-02-13",
+      "dayLabel": "13 Feb 2027 (Sat)",
+      "sessions": [
+        { "shift": "FN", "timeLabel": "9:30 AM – 12:30 PM", "startIso": "2027-02-13T09:30:00+05:30", "endIso": "2027-02-13T12:30:00+05:30", "papers": ["EC1", "ST", "XE", "XL"] },
+        { "shift": "AN", "timeLabel": "2:30 PM – 5:30 PM", "startIso": "2027-02-13T14:30:00+05:30", "endIso": "2027-02-13T17:30:00+05:30", "papers": ["EC2", "ME"] }
+      ]
+    },
+    {
+      "date": "2027-02-14",
+      "dayLabel": "14 Feb 2027 (Sun)",
+      "sessions": [
+        { "shift": "FN", "timeLabel": "9:30 AM – 12:30 PM", "startIso": "2027-02-14T09:30:00+05:30", "endIso": "2027-02-14T12:30:00+05:30", "papers": ["AE", "AR", "DA1", "EY", "IN", "PE"] },
+        { "shift": "AN", "timeLabel": "2:30 PM – 5:30 PM", "startIso": "2027-02-14T14:30:00+05:30", "endIso": "2027-02-14T17:30:00+05:30", "papers": ["CH", "DA2", "PI"] }
+      ]
+    },
+    {
+      "date": "2027-02-20",
+      "dayLabel": "20 Feb 2027 (Sat)",
+      "sessions": [
+        { "shift": "FN", "timeLabel": "9:30 AM – 12:30 PM", "startIso": "2027-02-20T09:30:00+05:30", "endIso": "2027-02-20T12:30:00+05:30", "papers": ["CE1"] },
+        { "shift": "AN", "timeLabel": "2:30 PM – 5:30 PM", "startIso": "2027-02-20T14:30:00+05:30", "endIso": "2027-02-20T17:30:00+05:30", "papers": ["CE2"] }
+      ]
+    },
+    {
+      "date": "2027-02-21",
+      "dayLabel": "21 Feb 2027 (Sun)",
+      "sessions": [
+        { "shift": "FN", "timeLabel": "9:30 AM – 12:30 PM", "startIso": "2027-02-21T09:30:00+05:30", "endIso": "2027-02-21T12:30:00+05:30", "papers": ["BT", "MA"] },
+        { "shift": "AN", "timeLabel": "2:30 PM – 5:30 PM", "startIso": "2027-02-21T14:30:00+05:30", "endIso": "2027-02-21T17:30:00+05:30", "papers": ["CY", "NM", "PH"] }
+      ]
+    }
+  ],
+  "twoPaperRules": {
+    "summary": "Candidates may appear in up to TWO test papers from the approved GATE 2027 combination list (confirm final matrix at gate2027.iitm.ac.in). Selecting a second paper automatically deduplicates General Aptitude (15 marks) and common Engineering Mathematics topics in the study tracker.",
+    "commonDeduplicationNote": "General Aptitude (GA — 15 marks) is identical across all 30 papers and counted only once. Core Engineering Maths topics overlap across AE, AG, BM, BT, CE, CH, CS, EC, EE, ES, IN, ME, MN, MT, NM, PE, PI, and XE0.",
+    "suggestedPairs": {
+      "AE": ["CE", "ME", "XE", "RA"],
+      "AG": ["CE", "ES", "XE", "XL"],
+      "AR": ["CE", "GE"],
+      "BM": ["BT", "EC", "EE", "IN", "XL"],
+      "BT": ["BM", "XL", "EY"],
+      "CE": ["AE", "AG", "AR", "ES", "GE", "MN", "NM", "XE"],
+      "CH": ["ES", "PE", "XE"],
+      "CS": ["DA", "EC", "EE", "GE", "MA", "PH", "ST", "RA"],
+      "CY": ["XL", "CH", "ES", "XE"],
+      "DA": ["CS", "EC", "EE", "MA", "ME", "PH", "ST", "XE", "RA"],
+      "EC": ["CS", "DA", "EE", "IN", "PH", "RA"],
+      "EE": ["CS", "DA", "EC", "IN", "PH", "RA"],
+      "ES": ["AG", "CE", "CH", "CY", "GE", "XE", "XL"],
+      "EY": ["BT", "ES", "GG", "XL"],
+      "GE": ["AR", "CE", "CS", "ES", "GG"],
+      "GG": ["CE", "ES", "GE", "MN", "PE"],
+      "IN": ["BM", "EC", "EE", "ME", "PH", "RA"],
+      "MA": ["CS", "DA", "PH", "ST"],
+      "ME": ["AE", "DA", "IN", "NM", "PI", "RA", "XE"],
+      "MN": ["CE", "ES", "GG", "PE", "XE"],
+      "MT": ["ME", "PI", "XE", "CH"],
+      "NM": ["AE", "CE", "ME", "XE"],
+      "PE": ["CH", "ES", "GG", "MN", "XE"],
+      "PH": ["CS", "DA", "EC", "EE", "IN", "MA", "ST", "XE"],
+      "PI": ["ME", "MT", "XE", "RA"],
+      "RA": ["CS", "DA", "EC", "EE", "IN", "ME", "PI"],
+      "ST": ["CS", "DA", "MA", "XH"],
+      "XE": ["AE", "AG", "CE", "CH", "DA", "ES", "ME", "MN", "MT", "NM", "PE", "PH", "PI"],
+      "XH": ["ST", "DA"],
+      "XL": ["BM", "BT", "CY", "ES", "EY"]
+    }
+  },
+  "papers": [
+    {
+      "code": "CS",
+      "name": "Computer Science & Information Technology",
+      "shortName": "CS/IT (CSE)",
+      "aliases": ["CSIT", "CS/IT", "CS IT", "CSE", "IT", "Computer Science"],
+      "category": "Core Engineering",
+      "flagship": true,
+      "pyqStatus": "verified",
+      "markSplit": { "GA": 15, "EnggMaths": 13, "Core": 72, "label": "GA 15 + Engg Maths 13 + Core Subject 72 = 100" },
+      "shifts": ["CS1", "CS2", "CS3"],
+      "archiveRange": "2010–2026 (17 PDFs, 20 Unique Sets)",
+      "commonGroups": ["GA", "EM_CORE"],
+      "badge": "Flagship — Verified 2010–2026 Data"
+    },
+    {
+      "code": "AE",
+      "name": "Aerospace Engineering",
+      "shortName": "Aerospace",
+      "category": "Core Engineering",
+      "flagship": false,
+      "pyqStatus": "template",
+      "markSplit": { "GA": 15, "EnggMaths": 13, "Core": 72, "label": "GA 15 + Engg Maths 13 + Core Subject 72 = 100" },
+      "shifts": ["AE"],
+      "archiveRange": "Up to 15 years (confirm on gate2027.iitm.ac.in)",
+      "commonGroups": ["GA", "EM_CORE"]
+    },
+    {
+      "code": "AG",
+      "name": "Agricultural Engineering",
+      "shortName": "Agricultural",
+      "category": "Core Engineering",
+      "flagship": false,
+      "pyqStatus": "template",
+      "markSplit": { "GA": 15, "EnggMaths": 13, "Core": 72, "label": "GA 15 + Engg Maths 13 + Core Subject 72 = 100" },
+      "shifts": ["AG"],
+      "archiveRange": "Up to 15 years (confirm on gate2027.iitm.ac.in)",
+      "commonGroups": ["GA", "EM_CORE"]
+    },
+    {
+      "code": "AR",
+      "name": "Architecture and Planning",
+      "shortName": "Architecture",
+      "category": "Two-Part Special",
+      "flagship": false,
+      "pyqStatus": "template",
+      "markSplit": { "GA": 15, "PartA": 60, "PartB": 25, "label": "GA 15 + Part A 60 + Part B1 Architecture / B2 Planning 25 = 100" },
+      "optionalParts": ["B1 Architecture", "B2 Planning"],
+      "shifts": ["AR"],
+      "archiveRange": "Up to 15 years (Part A/B format revised in recent cycles)",
+      "commonGroups": ["GA"]
+    },
+    {
+      "code": "BM",
+      "name": "Biomedical Engineering",
+      "shortName": "Biomedical",
+      "category": "Core Engineering",
+      "flagship": false,
+      "pyqStatus": "template",
+      "markSplit": { "GA": 15, "EnggMaths": 13, "Core": 72, "label": "GA 15 + Engg Maths 13 + Core Subject 72 = 100" },
+      "shifts": ["BM"],
+      "archiveRange": "Since launch (confirm available years on official archive)",
+      "commonGroups": ["GA", "EM_CORE"]
+    },
+    {
+      "code": "BT",
+      "name": "Biotechnology",
+      "shortName": "Biotech",
+      "category": "Core Engineering",
+      "flagship": false,
+      "pyqStatus": "template",
+      "markSplit": { "GA": 15, "EnggMaths": 13, "Core": 72, "label": "GA 15 + Engg Maths 13 + Core Subject 72 = 100" },
+      "shifts": ["BT"],
+      "archiveRange": "Up to 15 years (confirm on gate2027.iitm.ac.in)",
+      "commonGroups": ["GA", "EM_CORE"]
+    },
+    {
+      "code": "CE",
+      "name": "Civil Engineering",
+      "shortName": "Civil",
+      "category": "Core Engineering",
+      "flagship": false,
+      "pyqStatus": "template",
+      "markSplit": { "GA": 15, "EnggMaths": 13, "Core": 72, "label": "GA 15 + Engg Maths 13 + Core Subject 72 = 100" },
+      "shifts": ["CE1", "CE2"],
+      "archiveRange": "Up to 15 years (confirm on gate2027.iitm.ac.in)",
+      "commonGroups": ["GA", "EM_CORE"]
+    },
+    {
+      "code": "CH",
+      "name": "Chemical Engineering",
+      "shortName": "Chemical",
+      "category": "Core Engineering",
+      "flagship": false,
+      "pyqStatus": "template",
+      "markSplit": { "GA": 15, "EnggMaths": 13, "Core": 72, "label": "GA 15 + Engg Maths 13 + Core Subject 72 = 100" },
+      "shifts": ["CH"],
+      "archiveRange": "Up to 15 years (confirm on gate2027.iitm.ac.in)",
+      "commonGroups": ["GA", "EM_CORE"]
+    },
+    {
+      "code": "CY",
+      "name": "Chemistry",
+      "shortName": "Chemistry",
+      "category": "Direct Subject",
+      "flagship": false,
+      "pyqStatus": "template",
+      "markSplit": { "GA": 15, "Subject": 85, "label": "GA 15 + Subject 85 = 100" },
+      "shifts": ["CY"],
+      "archiveRange": "Up to 15 years (confirm on gate2027.iitm.ac.in)",
+      "commonGroups": ["GA"]
+    },
+    {
+      "code": "DA",
+      "name": "Data Science & Artificial Intelligence",
+      "shortName": "Data Sci & AI",
+      "category": "Direct Subject",
+      "flagship": false,
+      "pyqStatus": "template",
+      "markSplit": { "GA": 15, "Subject": 85, "label": "GA 15 + Subject 85 = 100" },
+      "shifts": ["DA1", "DA2"],
+      "archiveRange": "Since launch (introduced in GATE 2024)",
+      "commonGroups": ["GA", "PROB_LINALG"]
+    },
+    {
+      "code": "EC",
+      "name": "Electronics & Communication Engineering",
+      "shortName": "ECE",
+      "category": "Core Engineering",
+      "flagship": false,
+      "pyqStatus": "template",
+      "markSplit": { "GA": 15, "EnggMaths": 13, "Core": 72, "label": "GA 15 + Engg Maths 13 + Core Subject 72 = 100" },
+      "shifts": ["EC1", "EC2"],
+      "archiveRange": "Up to 15 years (confirm on gate2027.iitm.ac.in)",
+      "commonGroups": ["GA", "EM_CORE"]
+    },
+    {
+      "code": "EE",
+      "name": "Electrical Engineering",
+      "shortName": "Electrical",
+      "category": "Core Engineering",
+      "flagship": false,
+      "pyqStatus": "template",
+      "markSplit": { "GA": 15, "EnggMaths": 13, "Core": 72, "label": "GA 15 + Engg Maths 13 + Core Subject 72 = 100" },
+      "shifts": ["EE"],
+      "archiveRange": "Up to 15 years (confirm on gate2027.iitm.ac.in)",
+      "commonGroups": ["GA", "EM_CORE"]
+    },
+    {
+      "code": "ES",
+      "name": "Environmental Science & Engineering",
+      "shortName": "Env Science",
+      "category": "Core Engineering",
+      "flagship": false,
+      "pyqStatus": "template",
+      "markSplit": { "GA": 15, "EnggMaths": 13, "Core": 72, "label": "GA 15 + Engg Maths 13 + Core Subject 72 = 100" },
+      "shifts": ["ES"],
+      "archiveRange": "Since launch (confirm available years on official archive)",
+      "commonGroups": ["GA", "EM_CORE"]
+    },
+    {
+      "code": "EY",
+      "name": "Ecology and Evolution",
+      "shortName": "Ecology",
+      "category": "Direct Subject",
+      "flagship": false,
+      "pyqStatus": "template",
+      "markSplit": { "GA": 15, "Subject": 85, "label": "GA 15 + Subject 85 = 100" },
+      "shifts": ["EY"],
+      "archiveRange": "Up to 15 years (confirm on gate2027.iitm.ac.in)",
+      "commonGroups": ["GA"]
+    },
+    {
+      "code": "GE",
+      "name": "Geomatics Engineering",
+      "shortName": "Geomatics",
+      "category": "Two-Part Special",
+      "flagship": false,
+      "pyqStatus": "template",
+      "markSplit": { "GA": 15, "PartA": 55, "PartB": 30, "label": "GA 15 + Part A 55 + Part B1 Surveying & Mapping / B2 Image Processing & Analysis 30 = 100" },
+      "optionalParts": ["B1 Surveying & Mapping", "B2 Image Processing & Analysis"],
+      "shifts": ["GE"],
+      "archiveRange": "Since launch (confirm available years on official archive)",
+      "commonGroups": ["GA"]
+    },
+    {
+      "code": "GG",
+      "name": "Geology & Geophysics",
+      "shortName": "Geology/Geophy",
+      "category": "Two-Part Special",
+      "flagship": false,
+      "pyqStatus": "template",
+      "markSplit": { "GA": 15, "PartA": 25, "PartB": 60, "label": "GA 15 + Part A 25 + Part B1 Geology / B2 Geophysics 60 = 100" },
+      "optionalParts": ["B1 Geology", "B2 Geophysics"],
+      "shifts": ["GG"],
+      "archiveRange": "Up to 15 years (confirm on gate2027.iitm.ac.in)",
+      "commonGroups": ["GA"]
+    },
+    {
+      "code": "IN",
+      "name": "Instrumentation Engineering",
+      "shortName": "Instrumentation",
+      "category": "Core Engineering",
+      "flagship": false,
+      "pyqStatus": "template",
+      "markSplit": { "GA": 15, "EnggMaths": 13, "Core": 72, "label": "GA 15 + Engg Maths 13 + Core Subject 72 = 100" },
+      "shifts": ["IN"],
+      "archiveRange": "Up to 15 years (confirm on gate2027.iitm.ac.in)",
+      "commonGroups": ["GA", "EM_CORE"]
+    },
+    {
+      "code": "MA",
+      "name": "Mathematics",
+      "shortName": "Mathematics",
+      "category": "Direct Subject",
+      "flagship": false,
+      "pyqStatus": "template",
+      "markSplit": { "GA": 15, "Subject": 85, "label": "GA 15 + Subject 85 = 100" },
+      "shifts": ["MA"],
+      "archiveRange": "Up to 15 years (confirm on gate2027.iitm.ac.in)",
+      "commonGroups": ["GA", "PROB_LINALG"]
+    },
+    {
+      "code": "ME",
+      "name": "Mechanical Engineering",
+      "shortName": "Mechanical",
+      "category": "Core Engineering",
+      "flagship": false,
+      "pyqStatus": "template",
+      "markSplit": { "GA": 15, "EnggMaths": 13, "Core": 72, "label": "GA 15 + Engg Maths 13 + Core Subject 72 = 100" },
+      "shifts": ["ME"],
+      "archiveRange": "Up to 15 years (confirm on gate2027.iitm.ac.in)",
+      "commonGroups": ["GA", "EM_CORE"]
+    },
+    {
+      "code": "MN",
+      "name": "Mining Engineering",
+      "shortName": "Mining",
+      "category": "Core Engineering",
+      "flagship": false,
+      "pyqStatus": "template",
+      "markSplit": { "GA": 15, "EnggMaths": 13, "Core": 72, "label": "GA 15 + Engg Maths 13 + Core Subject 72 = 100" },
+      "shifts": ["MN"],
+      "archiveRange": "Up to 15 years (confirm on gate2027.iitm.ac.in)",
+      "commonGroups": ["GA", "EM_CORE"]
+    },
+    {
+      "code": "MT",
+      "name": "Metallurgical Engineering",
+      "shortName": "Metallurgy",
+      "category": "Core Engineering",
+      "flagship": false,
+      "pyqStatus": "template",
+      "markSplit": { "GA": 15, "EnggMaths": 13, "Core": 72, "label": "GA 15 + Engg Maths 13 + Core Subject 72 = 100" },
+      "shifts": ["MT"],
+      "archiveRange": "Up to 15 years (confirm on gate2027.iitm.ac.in)",
+      "commonGroups": ["GA", "EM_CORE"]
+    },
+    {
+      "code": "NM",
+      "name": "Naval Architecture & Marine Engineering",
+      "shortName": "Naval & Marine",
+      "category": "Core Engineering",
+      "flagship": false,
+      "pyqStatus": "template",
+      "markSplit": { "GA": 15, "EnggMaths": 13, "Core": 72, "label": "GA 15 + Engg Maths 13 + Core Subject 72 = 100" },
+      "shifts": ["NM"],
+      "archiveRange": "Since launch (confirm available years on official archive)",
+      "commonGroups": ["GA", "EM_CORE"]
+    },
+    {
+      "code": "PE",
+      "name": "Petroleum Engineering",
+      "shortName": "Petroleum",
+      "category": "Core Engineering",
+      "flagship": false,
+      "pyqStatus": "template",
+      "markSplit": { "GA": 15, "EnggMaths": 13, "Core": 72, "label": "GA 15 + Engg Maths 13 + Core Subject 72 = 100" },
+      "shifts": ["PE"],
+      "archiveRange": "Since launch (confirm available years on official archive)",
+      "commonGroups": ["GA", "EM_CORE"]
+    },
+    {
+      "code": "PH",
+      "name": "Physics",
+      "shortName": "Physics",
+      "category": "Direct Subject",
+      "flagship": false,
+      "pyqStatus": "template",
+      "markSplit": { "GA": 15, "Subject": 85, "label": "GA 15 + Subject 85 = 100" },
+      "shifts": ["PH"],
+      "archiveRange": "Up to 15 years (confirm on gate2027.iitm.ac.in)",
+      "commonGroups": ["GA"]
+    },
+    {
+      "code": "PI",
+      "name": "Production & Industrial Engineering",
+      "shortName": "Prod & Ind",
+      "category": "Core Engineering",
+      "flagship": false,
+      "pyqStatus": "template",
+      "markSplit": { "GA": 15, "EnggMaths": 13, "Core": 72, "label": "GA 15 + Engg Maths 13 + Core Subject 72 = 100" },
+      "shifts": ["PI"],
+      "archiveRange": "Up to 15 years (confirm on gate2027.iitm.ac.in)",
+      "commonGroups": ["GA", "EM_CORE"]
+    },
+    {
+      "code": "RA",
+      "name": "Robotics & Automation",
+      "shortName": "Robotics",
+      "category": "Two-Part Special",
+      "flagship": false,
+      "newIn2027": true,
+      "pyqStatus": "new2027",
+      "markSplit": { "GA": 15, "PartA": 60, "PartB": 25, "label": "GA 15 + Part A Compulsory 60 + Part B1 Electrical / B2 Mechanical 25 = 100" },
+      "optionalParts": ["B1 Electrical", "B2 Mechanical"],
+      "shifts": ["RA"],
+      "archiveRange": "Since Launch / New in 2027 (no historical PYQs yet)",
+      "commonGroups": ["GA", "EM_CORE"],
+      "badge": "New in 2027"
+    },
+    {
+      "code": "ST",
+      "name": "Statistics",
+      "shortName": "Statistics",
+      "category": "Direct Subject",
+      "flagship": false,
+      "pyqStatus": "template",
+      "markSplit": { "GA": 15, "Subject": 85, "label": "GA 15 + Subject 85 = 100" },
+      "shifts": ["ST"],
+      "archiveRange": "Since launch (confirm available years on official archive)",
+      "commonGroups": ["GA", "PROB_LINALG"]
+    },
+    {
+      "code": "XE",
+      "name": "Engineering Sciences",
+      "shortName": "Engg Sciences",
+      "category": "Multi-Section Optional",
+      "flagship": false,
+      "pyqStatus": "template",
+      "markSplit": { "GA": 15, "Compulsory": 15, "Optional": 70, "label": "GA 15 + XE0 Engg Maths 15 + any TWO of XE1–XE9 × 35 = 70 (Total 100)" },
+      "optionalParts": [
+        "XE1 Fluid Mechanics",
+        "XE2 Materials Science",
+        "XE3 Solid Mechanics",
+        "XE4 Thermodynamics",
+        "XE5 Polymer Sci & Engg",
+        "XE6 Food Tech",
+        "XE7 Atmospheric & Oceanic Sci",
+        "XE8 Energy Sci",
+        "XE9 Textile Engg & Fibre Science [Converted from TF]"
+      ],
+      "shifts": ["XE"],
+      "archiveRange": "Up to 15 years (Note: TF merged as XE9 in 2027)",
+      "commonGroups": ["GA", "EM_CORE"]
+    },
+    {
+      "code": "XH",
+      "name": "Humanities & Social Sciences",
+      "shortName": "Humanities",
+      "category": "Multi-Section Optional",
+      "flagship": false,
+      "pyqStatus": "template",
+      "markSplit": { "GA": 15, "Compulsory": 25, "Optional": 60, "label": "GA 15 + XH0 Reasoning & Comprehension 25 + ONE of XH1–XH6 = 60 (Total 100)" },
+      "optionalParts": [
+        "XH1 Economics",
+        "XH2 English",
+        "XH3 Linguistics",
+        "XH4 Philosophy",
+        "XH5 Psychology",
+        "XH6 Sociology"
+      ],
+      "shifts": ["XH"],
+      "archiveRange": "Since launch (confirm available years on official archive)",
+      "commonGroups": ["GA"]
+    },
+    {
+      "code": "XL",
+      "name": "Life Sciences",
+      "shortName": "Life Sciences",
+      "category": "Multi-Section Optional",
+      "flagship": false,
+      "pyqStatus": "template",
+      "markSplit": { "GA": 15, "Compulsory": 25, "Optional": 60, "label": "GA 15 + XL0 Chemistry 25 + any TWO of XL1–XL5 × 30 = 60 (Total 100)" },
+      "optionalParts": [
+        "XL1 Biochemistry",
+        "XL2 Botany",
+        "XL3 Microbiology",
+        "XL4 Zoology",
+        "XL5 Food Technology"
+      ],
+      "shifts": ["XL"],
+      "archiveRange": "Up to 15 years (confirm on gate2027.iitm.ac.in)",
+      "commonGroups": ["GA"]
+    }
+  ]
+}

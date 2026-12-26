@@ -1,0 +1,143 @@
+{
+  "schemaVersion": "1.0.0",
+  "code": "ST",
+  "name": "Statistics",
+  "shortName": "Statistics",
+  "category": "Direct Subject",
+  "verified": false,
+  "pyqStatus": "template",
+  "newIn2027": false,
+  "dataBadge": "Template / Upload Branch PYQ JSON",
+  "markSplit": {
+    "GA": 15,
+    "Subject": 85,
+    "label": "GA 15 + Subject 85 = 100"
+  },
+  "optionalParts": [],
+  "honestyNote": "Historical PYQ frequency PDFs for this branch have not yet been uploaded. In line with strict data honesty, NO fake hit counts or probabilities are shown. Track syllabus progress normally, or drop in a custom audited PYQ JSON using the Upload button.",
+  "archiveRange": "Since launch (confirm available years on official archive)",
+  "subjects": [
+    {
+      "id": "Calculus & Matrix Theory",
+      "name": "Calculus & Matrix Theory",
+      "syllabus2027Status": "template"
+    },
+    {
+      "id": "Probability & Stochastic Processes",
+      "name": "Probability & Stochastic Processes",
+      "syllabus2027Status": "template"
+    },
+    {
+      "id": "Statistical Inference",
+      "name": "Statistical Inference",
+      "syllabus2027Status": "template"
+    },
+    {
+      "id": "Regression & Multivariate Analysis",
+      "name": "Regression & Multivariate Analysis",
+      "syllabus2027Status": "template"
+    },
+    {
+      "id": "Design of Experiments & Non-Parametrics",
+      "name": "Design of Experiments & Non-Parametrics",
+      "syllabus2027Status": "template"
+    }
+  ],
+  "topics": [
+    {
+      "id": "st-01",
+      "rank": 1,
+      "subject": "Calculus & Matrix Theory",
+      "subtopic": "Multivariable Calculus, Rank & Eigenvalues",
+      "hits": null,
+      "denominator": null,
+      "chancePercent": null,
+      "level": "TEMPLATE",
+      "tag": "Source Needed \u2014 Upload Branch PYQ JSON",
+      "mustDo8of8": false,
+      "recentHits": null,
+      "momentum": null,
+      "momentumPp": null,
+      "updated2027": false,
+      "status": "active",
+      "estHours": 5,
+      "overlapKey": "EM_LINALG"
+    },
+    {
+      "id": "st-02",
+      "rank": 2,
+      "subject": "Probability & Stochastic Processes",
+      "subtopic": "Distributions, Limit Theorems & Markov Chains",
+      "hits": null,
+      "denominator": null,
+      "chancePercent": null,
+      "level": "TEMPLATE",
+      "tag": "Source Needed \u2014 Upload Branch PYQ JSON",
+      "mustDo8of8": false,
+      "recentHits": null,
+      "momentum": null,
+      "momentumPp": null,
+      "updated2027": false,
+      "status": "active",
+      "estHours": 5,
+      "overlapKey": null
+    },
+    {
+      "id": "st-03",
+      "rank": 3,
+      "subject": "Statistical Inference",
+      "subtopic": "Estimation, UMVUE, MLE & Hypothesis Testing",
+      "hits": null,
+      "denominator": null,
+      "chancePercent": null,
+      "level": "TEMPLATE",
+      "tag": "Source Needed \u2014 Upload Branch PYQ JSON",
+      "mustDo8of8": false,
+      "recentHits": null,
+      "momentum": null,
+      "momentumPp": null,
+      "updated2027": false,
+      "status": "active",
+      "estHours": 5,
+      "overlapKey": null
+    },
+    {
+      "id": "st-04",
+      "rank": 4,
+      "subject": "Regression & Multivariate Analysis",
+      "subtopic": "Linear Models, ANOVA, PCA & Discriminant Analysis",
+      "hits": null,
+      "denominator": null,
+      "chancePercent": null,
+      "level": "TEMPLATE",
+      "tag": "Source Needed \u2014 Upload Branch PYQ JSON",
+      "mustDo8of8": false,
+      "recentHits": null,
+      "momentum": null,
+      "momentumPp": null,
+      "updated2027": false,
+      "status": "active",
+      "estHours": 5,
+      "overlapKey": null
+    },
+    {
+      "id": "st-05",
+      "rank": 5,
+      "subject": "Design of Experiments & Non-Parametrics",
+      "subtopic": "CRD, RBD, LSD & Rank-Based Tests",
+      "hits": null,
+      "denominator": null,
+      "chancePercent": null,
+      "level": "TEMPLATE",
+      "tag": "Source Needed \u2014 Upload Branch PYQ JSON",
+      "mustDo8of8": false,
+      "recentHits": null,
+      "momentum": null,
+      "momentumPp": null,
+      "updated2027": false,
+      "status": "active",
+      "estHours": 5,
+      "overlapKey": null
+    }
+  ]
+}
